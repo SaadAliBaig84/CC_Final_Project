@@ -1,0 +1,7 @@
+let x: int = 2;
+while(x<5){
+    let x: int = 10;
+    print(x);
+    x=x+1;
+}
+print(x);
